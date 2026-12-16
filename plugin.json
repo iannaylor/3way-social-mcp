@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "3way-social",
+  "version": "0.1.0",
+  "description": "Discover relevant partner pages and check your domains, campaigns and existing deal status on 3way.social. The member server also exposes tools that can add or edit domains and campaigns, delete campaigns, send messages, and start or update deals. Marketplace deals may reserve or transfer credits.",
+  "author": {
+    "name": "BrellaCo",
+    "url": "https://3way.social"
+  },
+  "homepage": "https://3way.social",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "backlinks",
+    "link-building",
+    "marketplace",
+    "mcp"
+  ]
+}
